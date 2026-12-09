@@ -1,0 +1,35 @@
+{
+  "v": 1,
+  "mode": "omelette",
+  "root": "project/",
+  "title": "SET - Site",
+  "entry": "SET Saboia Site.html",
+  "pages": [
+    {
+      "path": "SET Saboia Site.html",
+      "title": "SET Saboia Engenharia e Tecnologia",
+      "kind": "plain"
+    }
+  ],
+  "migratorVersion": "artifact-migrator (claude-design-backend ed667f7ac9c1)",
+  "createdAt": "2026-11-12T01:08:56.502Z",
+  "source": {
+    "v": 1,
+    "app": "claude-design",
+    "url": "https://claude.ai/design/p/f2c9e6ea-280e-4b8d-af4b-b4738418f2ba",
+    "projectId": "f2c9e6ea-280e-4b8d-af4b-b4738418f2ba",
+    "exportedAt": "2026-11-12T01:08:56.502Z"
+  },
+  "report": {
+    "itemsVersion": 2,
+    "pages": {
+      "total": 1,
+      "ok": 1,
+      "partial": 0,
+      "notMigrated": 0
+    },
+    "items": [],
+    "truncated": 0,
+    "truncatedLeftOut": 0
+  }
+}

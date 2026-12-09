@@ -1,0 +1,11 @@
+:root{
+--ease-standard:cubic-bezier(0.2,0,0,1);/* @kind other */
+--duration-fast:180ms;/* @kind other */
+--duration-base:200ms;/* @kind other */
+--duration-slow:220ms;/* @kind other */
+--duration-enter:420ms;/* @kind other */
+--stagger-step:60ms;/* @kind other */
+--enter-offset:16px;/* @kind other */
+}
+@keyframes set-enter{from{opacity:0;transform:translateY(16px)}to{opacity:1;transform:none}}
+@media (prefers-reduced-motion:reduce){:root{--duration-fast:0ms;/* @kind other */--duration-base:0ms;/* @kind other */--duration-slow:0ms;/* @kind other */--duration-enter:0ms;/* @kind other */--stagger-step:0ms;/* @kind other */}}

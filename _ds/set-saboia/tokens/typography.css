@@ -1,0 +1,24 @@
+:root{
+--font-sans:"IBM Plex Sans",-apple-system,"Segoe UI",sans-serif;
+--font-mono:"IBM Plex Mono",ui-monospace,monospace;
+--font-heading:var(--font-sans);
+--font-body:var(--font-sans);
+
+--weight-regular:400;/* @kind font */--weight-medium:500;/* @kind font */--weight-semibold:600;/* @kind font */--weight-bold:700;/* @kind font */
+
+--text-h1:2.5rem;--lh-h1:1.15;/* @kind font */
+--text-h2:2rem;--lh-h2:1.2;/* @kind font */
+--text-h3:1.7rem;--lh-h3:1.25;/* @kind font */
+--text-h4:1.5rem;--lh-h4:1.3;/* @kind font */
+--text-h5:1.3rem;--lh-h5:1.4;/* @kind font */
+--text-h6:1.1rem;--lh-h6:1.4;/* @kind font */
+--text-body:1rem;--lh-body:1.55;/* @kind font */
+--text-small:0.875rem;--lh-small:1.4;/* @kind font */
+--text-overline:0.75rem;
+
+--tracking-heading:0.05em;/* @kind font */
+--tracking-tight:0.04em;/* @kind font */
+--tracking-wide:0.06em;/* @kind font */
+--tracking-overline:0.12em;/* @kind font */
+--tracking-normal:0;/* @kind font */
+}

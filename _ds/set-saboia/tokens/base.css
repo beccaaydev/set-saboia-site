@@ -1,0 +1,18 @@
+html{-webkit-text-size-adjust:100%}
+body{margin:0;font-family:var(--font-body);font-size:var(--text-body);line-height:var(--lh-body);color:var(--text-secondary);background:var(--bg-primary);-webkit-font-smoothing:antialiased}
+*,*::before,*::after{box-sizing:border-box}
+h1,h2,h3,h4,h5,h6{font-family:var(--font-heading);color:var(--text-primary);margin:0;text-wrap:balance}
+h1{font-size:var(--text-h1);line-height:var(--lh-h1);font-weight:700;letter-spacing:var(--tracking-heading);text-transform:uppercase}
+h2{font-size:var(--text-h2);line-height:var(--lh-h2);font-weight:700;letter-spacing:var(--tracking-heading);text-transform:uppercase}
+h3{font-size:var(--text-h3);line-height:var(--lh-h3);font-weight:600;letter-spacing:var(--tracking-tight);text-transform:uppercase}
+h4{font-size:var(--text-h4);line-height:var(--lh-h4);font-weight:600;letter-spacing:var(--tracking-tight);text-transform:uppercase}
+h5{font-size:var(--text-h5);line-height:var(--lh-h5);font-weight:500}
+h6{font-size:var(--text-h6);line-height:var(--lh-h6);font-weight:600;letter-spacing:var(--tracking-wide);text-transform:uppercase}
+p{margin:0;text-wrap:pretty}
+strong,b{font-weight:600;color:var(--text-primary)}
+small{font-size:var(--text-small);line-height:var(--lh-small)}
+a{color:var(--text-accent);text-decoration:none;transition:color var(--duration-fast) var(--ease-standard)}
+a:hover{color:var(--text-primary)}
+.set-kw{color:var(--text-accent)}
+.set-enter{animation:set-enter var(--duration-enter) var(--ease-standard) both}
+:focus-visible{outline:none;box-shadow:var(--shadow-focus)}
